@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f7f4ee"/>
+  <rect width="1200" height="12" fill="#6f2b34"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1a1512">
+    <text x="80" y="150" font-size="30" letter-spacing="3" fill="#6f2b34" font-family="Arial, sans-serif" font-weight="700">JASON KIM</text>
+    <text x="80" y="300" font-size="68" font-weight="700">Head of e-commerce &amp; AI</text>
+    <text x="80" y="380" font-size="68" font-weight="700">innovation — fashion</text>
+    <text x="80" y="480" font-size="30" fill="#4a423b" font-family="Arial, sans-serif">Wholesale &amp; DTC · post-purchase revenue to 94% lower</text>
+    <text x="80" y="522" font-size="30" fill="#4a423b" font-family="Arial, sans-serif">variant-photography cost</text>
+  </g>
+  <rect x="80" y="560" width="54" height="30" rx="4" fill="#6f2b34"/>
+  <text x="94" y="582" font-size="20" font-family="Georgia, serif" font-weight="700" fill="#f7f4ee">JK</text>
+  <text x="150" y="582" font-size="20" font-family="Arial, sans-serif" fill="#726a60">PLACEHOLDER — replace with a real branded image</text>
+</svg>
