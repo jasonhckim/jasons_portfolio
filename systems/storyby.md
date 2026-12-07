@@ -6,8 +6,8 @@ status: "Live"
 stack: "Next.js · Supabase"
 live_url: "https://storyby-linesheet.vercel.app"
 outcome: "A wholesale line sheet buyers open without signing in — filters, PDF export, hangtag and Avery 8163 sticker printing, color swatches, and CSV import, launched with 97 spring styles."
-image: ""
-image_alt: "Story By line sheet builder: a no-login buyer link and sticker sheet"
+image: /assets/images/storyby.webp
+image_alt: "Story By line sheet builder showing the 97-style grid with category and size filters and a 'Your line sheet' export panel"
 placeholder: "No-login buyer link, filtered line sheet, and an Avery 8163 sticker sheet"
 description: "Story By is a wholesale line sheet builder at HYFVE — no-login buyer links, filters, PDF export, hangtag and Avery 8163 sticker printing, color swatches, and CSV import."
 ---

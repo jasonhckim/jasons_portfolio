@@ -5,6 +5,9 @@ layout: default
 {%- comment -%} 2. HERO {%- endcomment -%}
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-inner">
+    {%- if page.hero_avatar and page.hero_avatar != "" -%}
+    <img class="hero-avatar" src="{{ page.hero_avatar | relative_url }}" alt="Jason Kim" width="72" height="72">
+    {%- endif -%}
     <p class="kicker">{{ page.hero_kicker | default: "Fashion wholesale &amp; DTC · Los Angeles" }}</p>
     <h1 id="hero-title" class="hero-title">{{ page.hero_headline }}</h1>
     <p class="hero-sub">{{ page.hero_subhead }}</p>
@@ -38,7 +41,8 @@ layout: default
     </header>
     <div class="work-grid">
       {%- for item in site.data.work -%}
-      <article class="work-card">
+      <article class="work-card{% if item.text_only %} work-card--text{% endif %}">
+        {%- unless item.text_only -%}
         <figure class="visual-slot">
           {%- if item.image and item.image != "" -%}
           <img src="{{ item.image | relative_url }}" alt="{{ item.image_alt | default: item.title }}" loading="lazy">
@@ -49,13 +53,25 @@ layout: default
           </div>
           {%- endif -%}
         </figure>
+        {%- endunless -%}
         <div class="work-body">
+          {%- if item.text_only -%}
+          <div class="work-head">
+            <p class="kicker">{{ item.kind }}</p>
+            {%- if item.metric -%}<span class="work-metric-chip">{{ item.metric }}</span>{%- endif -%}
+          </div>
+          <h3 class="work-title">{% if item.url %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
+          <p class="work-problem"><span class="eyebrow">Problem</span>{{ item.problem }}</p>
+          <p class="work-outcome"><span class="eyebrow">Outcome</span>{{ item.outcome }}</p>
+          {%- if item.url -%}<a class="text-link" href="{{ item.url | relative_url }}">Read the case study →</a>{%- endif -%}
+          {%- else -%}
           <p class="kicker">{{ item.kind }}</p>
           <h3 class="work-title">{% if item.url %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
           <p class="work-problem"><span class="eyebrow">Problem</span>{{ item.problem }}</p>
           <p class="work-outcome"><span class="eyebrow">Outcome</span>{{ item.outcome }}</p>
           {%- if item.metric -%}<p class="work-metric">{{ item.metric }}</p>{%- endif -%}
           {%- if item.url -%}<a class="text-link" href="{{ item.url | relative_url }}">Read the case study →</a>{%- endif -%}
+          {%- endif -%}
         </div>
       </article>
       {%- endfor -%}

@@ -1,6 +1,7 @@
 # Selected work cards (homepage). Order is intentional.
-# `metric` must be a real, sourced number. `image` is blank for now — the
-# template renders a labeled placeholder until a real artifact is dropped in.
+# `metric` must be a real, sourced number.
+# `image` → real artifact; `text_only: true` → intentional no-image card
+# (used for AI-architected systems that have no meaningful screenshot).
 - title: "Modasync"
   kind: "AI product imagery · live product"
   problem: >-
@@ -15,7 +16,6 @@
   url: /systems/modasync/
   image: /assets/images/modasync.webp
   image_alt: "Modasync's live output set turning one hanger photo of a linen dress into a generated model shot, an apricot colorway, and a ghost-mannequin product image"
-  placeholder: "Before / after variant grid — studio photo vs. AI-generated colorways"
 
 - title: "People's Design — revenue & CRO"
   kind: "E-commerce growth"
@@ -28,8 +28,7 @@
     so the audit runs in minutes instead of hours.
   metric: "+20% online revenue"
   url: /systems/website_optimizer/
-  image: ""
-  placeholder: "Revenue / bounce-rate trend and a sample CRO report page"
+  text_only: true
 
 - title: "Product Description Generator"
   kind: "Catalog automation"
@@ -43,8 +42,7 @@
     minutes (95%+ faster) at a few cents per catalog.
   metric: "−95% copy time"
   url: /systems/style_description/
-  image: ""
-  placeholder: "PDF catalog page → generated Google Sheet of titles & attributes"
+  text_only: true
 
 - title: "Post-Purchase Sales Agent"
   kind: "Lifecycle automation"
@@ -57,8 +55,7 @@
     delivery that saves 15–30 minutes of manual work per order.
   metric: "Minutes, not days"
   url: /systems/sales_agent/
-  image: ""
-  placeholder: "Order webhook → generated line-sheet PDF and the delivered email"
+  text_only: true
 
 - title: "Story By — Line Sheet Builder"
   kind: "Wholesale tooling · HYFVE"
@@ -71,5 +68,5 @@
     launched with 97 spring styles.
   metric: "97 spring styles live"
   url: /systems/storyby/
-  image: ""
-  placeholder: "No-login buyer link, filtered line sheet, and an Avery 8163 sticker sheet"
+  image: /assets/images/storyby.webp
+  image_alt: "Story By line sheet builder showing the 97-style grid with category and size filters and a 'Your line sheet' export panel"
