@@ -32,3 +32,6 @@ node_modules/
 npm-debug.log
 yarn-error.log
 
+
+# Local review artifacts (screenshots) — not part of the site
+portfolio-review/

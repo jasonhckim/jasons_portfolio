@@ -1,37 +1,71 @@
 # Jekyll configuration for GitHub Pages
-# Professional portfolio for Director of E-commerce | AI Engineering
+# Portfolio for Jason Kim — Head of E-commerce & AI Innovation
 
-title: Jason Kim | Director of E-commerce & AI Engineering
-description: Production-grade AI systems that automate e-commerce operations, reduce costs, and drive revenue growth. Showcasing real-world AI implementations in fashion wholesale and retail.
+# --- Identity / SEO -------------------------------------------------------
+title: "Jason Kim"
+tagline: "Head of E-commerce & AI Innovation"
+description: >-
+  Jason Kim runs the sales operation and ships the automation for fashion
+  wholesale and DTC — from post-purchase revenue to 94% lower variant-
+  photography cost.
 author: Jason Kim
 email: jasonhckim@gmail.com
-theme: minima
 
-# Exclude from processing
-exclude:
-  - .gitignore
-  - .github/
-  - README.md
+# Social / contact (phone intentionally omitted from public pages)
+linkedin: jasonhckim
+resume_url: /assets/resume.pdf
 
-# Markdown settings
+# Open Graph / Twitter card placeholder — TODO: replace with a real branded image
+og_image: /assets/images/og-image.png
+twitter_card: summary_large_image
+
+# --- URLs -----------------------------------------------------------------
+baseurl: "/jasons_portfolio"
+url: "https://jasonhckim.github.io"
+
+# --- Build ----------------------------------------------------------------
+# No theme gem: all layouts, includes, and CSS are local (self-contained),
+# so the build never depends on the Minima theme loading on GitHub Pages.
 markdown: kramdown
 kramdown:
   input: GFM
   hard_wrap: false
 
-# Site settings
-baseurl: "/jasons_portfolio"
-url: "https://jasonhckim.github.io"
-
-# Navigation - control which pages appear in header
-header_pages:
-  - systems/sales_agent.md
-  - systems/style_description.md
-  - systems/fashion_ai_studio.md
-  - systems/website_optimizer.md
-
-# Custom CSS
 plugins:
   - jekyll-feed
   - jekyll-sitemap
 
+# Blog permalinks
+permalink: /writing/:title/
+
+# Collections / defaults
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: "systems"
+    values:
+      layout: "case-study"
+
+# --- Navigation (short labels; see _data/nav.yml for the rendered menu) ----
+# Nav is defined in _data/nav.yml
+
+# --- Exclude internal / working files from the build and sitemap ----------
+exclude:
+  - .gitignore
+  - .github/
+  - README.md
+  - SETUP.md
+  - SHARING.md
+  - systems/template.md
+  - systems/README.md
+  - assets/README.md
+  - diagrams/README.md
+  - diagrams/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .jekyll-cache/
