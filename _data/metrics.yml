@@ -1,0 +1,14 @@
+# Proof bar — ONLY real numbers that already appear in repo content / resume.
+# Do not add figures that are not backed by a case study or the resume.
+- value: "+20%"
+  label: "Online revenue lift at People's Design"
+  note: "Data-driven e-commerce strategy"
+- value: "-15%"
+  label: "Bounce-rate reduction at People's Design"
+  note: "SEO, SEM & UX/UI improvements"
+- value: "-94%"
+  label: "Variant-photography cost ($26.25 → $1.54)"
+  note: "Fashion AI Studio"
+- value: "-95%"
+  label: "Catalog-copy time (4–8 hrs → 5–10 min)"
+  note: "Product Description Generator"

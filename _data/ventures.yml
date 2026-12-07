@@ -1,0 +1,53 @@
+# Side ventures / founder & product work. Order is intentional.
+# Link only to live sites — never to private source repositories.
+- name: "Modasync"
+  tagline: "AI product imagery for fashion e-commerce"
+  description: >-
+    Turns product photos into on-model shots and colorway variants for
+    e-commerce — the Fashion AI Studio system, now a commercial product at
+    $99/month.
+  url: "https://modasync.ai/"
+  links:
+    - label: "modasync.ai"
+      url: "https://modasync.ai/"
+
+- name: "Restii"
+  tagline: "AI restaurant ordering & waitlist SaaS"
+  description: >-
+    A SaaS platform that handles restaurant ordering and waitlist management
+    with AI, cutting front-of-house friction for operators and guests.
+  url: "https://restii.com"
+  links:
+    - label: "restii.com"
+      url: "https://restii.com"
+
+- name: "Broke College Eats"
+  tagline: "Student restaurant deals"
+  description: >-
+    A deals platform that connects students with local restaurant offers,
+    available on the web and as a native iOS app.
+  url: "https://brokecollegeeats.com/"
+  links:
+    - label: "brokecollegeeats.com"
+      url: "https://brokecollegeeats.com/"
+    - label: "iOS app"
+      url: "https://apps.apple.com/us/app/broke-college-eats/id6778843019"
+
+- name: "Digital Haute"
+  tagline: "Boutique buying tools"
+  description: >-
+    Buying tools for boutiques — inventory, budgets, team, Shopify OAuth, and
+    iOS.
+  url: "https://digitalhaute.com"
+  links:
+    - label: "digitalhaute.com"
+      url: "https://digitalhaute.com"
+
+- name: "NSY LLC"
+  tagline: "E-commerce marketing & sales"
+  description: >-
+    E-commerce marketing and sales.
+  url: "https://nsyllc.com"
+  links:
+    - label: "nsyllc.com"
+      url: "https://nsyllc.com"
