@@ -100,8 +100,8 @@ https://jasonhckim.github.io/jasons_portfolio/systems/sales_agent.html
 Product Description Generator:
 https://jasonhckim.github.io/jasons_portfolio/systems/style_description.html
 
-Fashion AI Studio:
-https://jasonhckim.github.io/jasons_portfolio/systems/fashion_ai_studio.html
+Modasync (Fashion AI Studio):
+https://jasonhckim.github.io/jasons_portfolio/systems/modasync.html
 
 Shopify CRO Analyzer:
 https://jasonhckim.github.io/jasons_portfolio/systems/website_optimizer.html
@@ -153,7 +153,6 @@ Portfolio: https://jasonhckim.github.io/jasons_portfolio/
 - [ ] Test all links on mobile devices
 - [ ] Verify images/diagrams load correctly
 - [ ] Check spelling and grammar
-- [ ] Update "Last updated" date if needed
 
 ---
 
@@ -190,8 +189,4 @@ After making changes:
 - In repository Settings → Pages → Custom domain
 - Add your domain (e.g., `jasonkim.dev`)
 - Update DNS records as instructed
-
----
-
-*Last updated: December 2024*
 

@@ -116,7 +116,6 @@ jasons_portfolio/
 
 - **Email:** jasonhckim@gmail.com
 - **LinkedIn:** [linkedin.com/in/jasonhckim](https://www.linkedin.com/in/jasonhckim)
-- **Phone:** 213-215-9252
 
 ---
 
@@ -131,7 +130,3 @@ Each system case study follows a structured approach:
 5. **Failure Modes & Safeguards** — Production-grade reliability measures
 6. **Results & Impact** — Quantified business outcomes
 7. **Future Improvements** — Iterative enhancement roadmap
-
----
-
-*Last updated: December 2024*
