@@ -7,8 +7,8 @@ image: ""
 ---
 
 <!--
-Draft. Every figure below comes from the Modasync (Fashion AI Studio) case
-study in this repo. Do not add numbers that aren't in that case study.
+Draft. Every figure below comes from the Modasync case study in this repo.
+Do not add numbers that aren't in that case study.
 -->
 
 Fashion e-commerce lives and dies on product imagery, and color variants are

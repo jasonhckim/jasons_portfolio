@@ -50,7 +50,7 @@ I specialize in building production-grade AI systems that replace manual operati
 
 ---
 
-### 3. [Fashion AI Studio](./systems/fashion_ai_studio.md)
+### 3. [Modasync](./systems/modasync.md)
 **Production-Grade Product Image Generation**
 
 - ⏱️ 94% time reduction: 8.5 minutes → 0.5 minutes per color variant
@@ -102,7 +102,8 @@ jasons_portfolio/
 ├── systems/              # AI system case studies
 │   ├── sales_agent.md
 │   ├── style_description.md
-│   ├── fashion_ai_studio.md
+│   ├── modasync.md
+│   ├── storyby.md
 │   └── website_optimizer.md
 ├── assets/               # Resume and supporting materials
 │   └── resume.pdf

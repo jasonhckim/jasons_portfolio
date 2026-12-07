@@ -100,7 +100,7 @@ https://jasonhckim.github.io/jasons_portfolio/systems/sales_agent.html
 Product Description Generator:
 https://jasonhckim.github.io/jasons_portfolio/systems/style_description.html
 
-Modasync (Fashion AI Studio):
+Modasync:
 https://jasonhckim.github.io/jasons_portfolio/systems/modasync.html
 
 Shopify CRO Analyzer:
@@ -135,7 +135,7 @@ Check it out: https://jasonhckim.github.io/jasons_portfolio/
 Built 3 production AI systems for fashion e-commerce:
 • AI Sales Agent (automated follow-ups)
 • Product Description Generator (95% time savings)
-• Fashion AI Studio (94% cost reduction)
+• Modasync (94% cost reduction)
 
 Portfolio: https://jasonhckim.github.io/jasons_portfolio/
 

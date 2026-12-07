@@ -34,8 +34,7 @@ Collections can launch with full color-variant coverage in hours instead of
 weeks, physical samples are only needed for final approval, and direct Shopify
 export cut manual upload time for catalog management.
 
-Started as the internal "Fashion AI Studio" system and is now a commercial
-product, **[Modasync](https://modasync.ai/)**, at $99/month.
+Now a commercial product, **[Modasync](https://modasync.ai/)**, at $99/month.
 
 ## How it works
 
