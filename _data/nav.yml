@@ -1,0 +1,18 @@
+# Primary navigation — short labels so they never wrap.
+# Section links point at anchors on the homepage; Writing is its own page.
+primary:
+  - label: Home
+    url: /#top
+  - label: Work
+    url: /#work
+  - label: Experience
+    url: /#experience
+  - label: Writing
+    url: /writing/
+  - label: Contact
+    url: /#contact
+
+# Rendered as a button on the right side of the header.
+resume:
+  label: Resume
+  url: /assets/resume.pdf

@@ -1,0 +1,61 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  {%- comment -%} Clean title: avoids the old "Jason Kim | Jason Kim …" duplication {%- endcomment -%}
+  {%- if page.url == "/" -%}
+    {%- assign page_title = site.title | append: " — " | append: site.tagline -%}
+  {%- elsif page.title -%}
+    {%- assign page_title = page.title | append: " — " | append: site.title -%}
+  {%- else -%}
+    {%- assign page_title = site.title -%}
+  {%- endif -%}
+  {%- assign page_desc = page.description | default: site.description | strip_newlines -%}
+  {%- assign page_image = page.image | default: site.og_image -%}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc }}">
+  <meta name="author" content="{{ site.author }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+
+  {%- comment -%} Open Graph {%- endcomment -%}
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_desc }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ page_image | absolute_url }}">
+
+  {%- comment -%} Twitter {%- endcomment -%}
+  <meta name="twitter:card" content="{{ site.twitter_card | default: 'summary_large_image' }}">
+  <meta name="twitter:title" content="{{ page_title }}">
+  <meta name="twitter:description" content="{{ page_desc }}">
+  <meta name="twitter:image" content="{{ page_image | absolute_url }}">
+
+  {%- comment -%} Favicon {%- endcomment -%}
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="alternate icon" href="{{ '/assets/favicon.ico' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/favicon.svg' | relative_url }}">
+
+  {%- comment -%} Fonts: editorial serif (Fraunces) + clean sans (Source Sans 3) {%- endcomment -%}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+  {%- feed_meta -%}
+  {%- if page.layout == 'post' -%}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ page_desc | jsonify }},
+    "datePublished": "{{ page.date | date_to_xmlschema }}",
+    "author": { "@type": "Person", "name": {{ site.author | jsonify }} },
+    "image": "{{ page_image | absolute_url }}"
+  }
+  </script>
+  {%- endif -%}
+</head>

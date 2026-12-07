@@ -100,8 +100,8 @@ https://jasonhckim.github.io/jasons_portfolio/systems/sales_agent.html
 Product Description Generator:
 https://jasonhckim.github.io/jasons_portfolio/systems/style_description.html
 
-Fashion AI Studio:
-https://jasonhckim.github.io/jasons_portfolio/systems/fashion_ai_studio.html
+Modasync:
+https://jasonhckim.github.io/jasons_portfolio/systems/modasync.html
 
 Shopify CRO Analyzer:
 https://jasonhckim.github.io/jasons_portfolio/systems/website_optimizer.html
@@ -135,7 +135,7 @@ Check it out: https://jasonhckim.github.io/jasons_portfolio/
 Built 3 production AI systems for fashion e-commerce:
 • AI Sales Agent (automated follow-ups)
 • Product Description Generator (95% time savings)
-• Fashion AI Studio (94% cost reduction)
+• Modasync (94% cost reduction)
 
 Portfolio: https://jasonhckim.github.io/jasons_portfolio/
 
@@ -153,7 +153,6 @@ Portfolio: https://jasonhckim.github.io/jasons_portfolio/
 - [ ] Test all links on mobile devices
 - [ ] Verify images/diagrams load correctly
 - [ ] Check spelling and grammar
-- [ ] Update "Last updated" date if needed
 
 ---
 
@@ -190,8 +189,4 @@ After making changes:
 - In repository Settings → Pages → Custom domain
 - Add your domain (e.g., `jasonkim.dev`)
 - Update DNS records as instructed
-
----
-
-*Last updated: December 2024*
 

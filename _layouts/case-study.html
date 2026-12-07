@@ -1,0 +1,43 @@
+---
+layout: default
+---
+<article class="case-study">
+  <div class="wrap wrap-narrow">
+    <a class="back-link" href="{{ '/#work' | relative_url }}">← Selected work</a>
+
+    <header class="cs-head">
+      {%- if page.kind -%}<p class="kicker">{{ page.kind }}</p>{%- endif -%}
+      <h1>{{ page.title }}</h1>
+
+      <ul class="cs-meta">
+        {%- if page.status -%}<li>{{ page.status }}</li>{%- endif -%}
+        {%- if page.date_label -%}<li>{{ page.date_label }}</li>{%- endif -%}
+        {%- if page.stack -%}<li class="cs-meta-stack">{{ page.stack }}</li>{%- endif -%}
+      </ul>
+
+      {%- if page.outcome -%}<p class="lede">{{ page.outcome }}</p>{%- endif -%}
+
+      {%- if page.live_url -%}
+      <p class="cs-actions">
+        <a class="btn btn-primary" href="{{ page.live_url }}" rel="noopener" target="_blank">Visit live site →</a>
+      </p>
+      {%- endif -%}
+    </header>
+
+    {%- comment -%} Hero visual slot — real artifact or a labeled placeholder {%- endcomment -%}
+    <figure class="visual-slot visual-slot-lg">
+      {%- if page.image and page.image != "" -%}
+      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}">
+      {%- else -%}
+      <div class="visual-slot-body">
+        <span class="visual-slot-tag">Image placeholder</span>
+        <span class="visual-slot-caption">{{ page.placeholder | default: 'Add a screenshot or artifact here.' }}</span>
+      </div>
+      {%- endif -%}
+    </figure>
+
+    <div class="prose">
+      {{ content }}
+    </div>
+  </div>
+</article>

@@ -1,0 +1,74 @@
+# Selected work cards (homepage). Order is intentional.
+# `metric` must be a real, sourced number. `image` is blank for now — the
+# template renders a labeled placeholder until a real artifact is dropped in.
+- title: "Modasync"
+  kind: "AI product imagery · live product"
+  problem: >-
+    Every color variant meant physical samples, studio time, and retouching —
+    about 8.5 minutes and $26.25 per variant across a season of SKUs.
+  outcome: >-
+    A production system generates e-commerce-ready variants on demand in ~0.5
+    minutes at $1.54 each — a 94% cut in both time and cost — and processes
+    100+ images per batch with Shopify export. Now a commercial product,
+    Modasync, at $99/month.
+  metric: "−94% time & cost"
+  url: /systems/modasync/
+  image: ""
+  placeholder: "Before / after variant grid — studio photo vs. AI-generated colorways"
+
+- title: "People's Design — revenue & CRO"
+  kind: "E-commerce growth"
+  problem: >-
+    A multi-market storefront (Shopify, Amazon, Coupang) was leaking
+    conversions, with no repeatable way to audit store performance.
+  outcome: >-
+    Data-driven strategy plus UX, SEO and SEM work lifted online revenue 20%
+    and cut bounce rate 15%. I later shipped an automated Shopify CRO analyzer
+    so the audit runs in minutes instead of hours.
+  metric: "+20% online revenue"
+  url: /systems/website_optimizer/
+  image: ""
+  placeholder: "Revenue / bounce-rate trend and a sample CRO report page"
+
+- title: "Product Description Generator"
+  kind: "Catalog automation"
+  problem: >-
+    Each season needed SEO titles, 300–350-character descriptions and
+    structured attributes for hundreds of styles — 5–10 minutes of manual
+    copywriting per product.
+  outcome: >-
+    GPT-4o vision drafts titles, descriptions and attributes straight into an
+    editable Google Sheet: a 50-product catalog drops from 4–8 hours to 5–10
+    minutes (95%+ faster) at a few cents per catalog.
+  metric: "−95% copy time"
+  url: /systems/style_description/
+  image: ""
+  placeholder: "PDF catalog page → generated Google Sheet of titles & attributes"
+
+- title: "Post-Purchase Sales Agent"
+  kind: "Lifecycle automation"
+  problem: >-
+    Wholesale orders shipped with no personalized follow-up — the sales team
+    had no capacity to recommend add-ons before fulfillment.
+  outcome: >-
+    An agent triggers on each Shopify order, scores thousands of SKUs, and
+    emails a personalized line sheet within minutes — with duplicate-safe
+    delivery that saves 15–30 minutes of manual work per order.
+  metric: "Minutes, not days"
+  url: /systems/sales_agent/
+  image: ""
+  placeholder: "Order webhook → generated line-sheet PDF and the delivered email"
+
+- title: "Story By — Line Sheet Builder"
+  kind: "Wholesale tooling · HYFVE"
+  problem: >-
+    Buyers needed to browse and order from seasonal line sheets without account
+    friction, while reps juggled PDFs and manual hangtag and sticker printing.
+  outcome: >-
+    A Next.js + Supabase app with no-login buyer links, filters, PDF export,
+    hangtag and Avery 8163 sticker printing, color swatches and CSV import —
+    launched with 97 spring styles.
+  metric: "97 spring styles live"
+  url: /systems/storyby/
+  image: ""
+  placeholder: "No-login buyer link, filtered line sheet, and an Avery 8163 sticker sheet"

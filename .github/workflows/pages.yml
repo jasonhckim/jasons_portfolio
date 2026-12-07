@@ -1,40 +1,41 @@
-name: Deploy GitHub Pages
+name: Build check
+
+# GitHub Pages serves this site via "Deploy from a branch" (GitHub builds the
+# Jekyll site internally on the deploy branch). This workflow therefore does
+# NOT deploy — it only builds the site to catch errors on pushes and PRs, so it
+# cannot interfere with the branch-based Pages deployment. It intentionally has
+# no `pages: write` / `id-token: write` permissions and does not upload a Pages
+# artifact.
 
 on:
   push:
     branches:
       - main
       - master
+  pull_request:
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: "jekyll-build-${{ github.ref }}"
+  cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
-      
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
-      
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
 
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Build site (GitHub Pages compatible)
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --trace
