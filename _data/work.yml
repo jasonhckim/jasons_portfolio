@@ -13,7 +13,8 @@
     Modasync, at $99/month.
   metric: "−94% time & cost"
   url: /systems/modasync/
-  image: ""
+  image: /assets/images/modasync.webp
+  image_alt: "Modasync's live output set turning one hanger photo of a linen dress into a generated model shot, an apricot colorway, and a ghost-mannequin product image"
   placeholder: "Before / after variant grid — studio photo vs. AI-generated colorways"
 
 - title: "People's Design — revenue & CRO"

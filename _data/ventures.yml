@@ -1,11 +1,14 @@
 # Side ventures / founder & product work. Order is intentional.
 # Link only to live sites — never to private source repositories.
+# Thumbnails were captured from each live public site (Dec 2026).
 - name: "Modasync"
   tagline: "AI product imagery for fashion e-commerce"
   description: >-
     Turns product photos into on-model shots and colorway variants for
     e-commerce — now a commercial product at $99/month.
   url: "https://modasync.ai/"
+  image: /assets/images/modasync.webp
+  image_alt: "Modasync homepage showing one hanger photo of a linen dress generated into a model shot, an apricot colorway, and a ghost-mannequin product image"
   links:
     - label: "modasync.ai"
       url: "https://modasync.ai/"
@@ -16,6 +19,8 @@
     A SaaS platform that handles restaurant ordering and waitlist management
     with AI, cutting front-of-house friction for operators and guests.
   url: "https://restii.com"
+  image: /assets/images/ventures/restii.webp
+  image_alt: "Restii waitlist and tableside ordering shown on a tablet and phone for all-you-can-eat restaurants"
   links:
     - label: "restii.com"
       url: "https://restii.com"
@@ -26,6 +31,8 @@
     A deals platform that connects students with local restaurant offers,
     available on the web and as a native iOS app.
   url: "https://brokecollegeeats.com/"
+  image: /assets/images/ventures/broke-college-eats.webp
+  image_alt: "Three Broke College Eats iOS app screens: student food deals near campus, a map of deals by city, and new daily lunch specials"
   links:
     - label: "brokecollegeeats.com"
       url: "https://brokecollegeeats.com/"
@@ -38,6 +45,8 @@
     Buying tools for boutiques — inventory, budgets, team, Shopify OAuth, and
     iOS.
   url: "https://digitalhaute.com"
+  image: /assets/images/ventures/digital-haute.webp
+  image_alt: "Digital Haute boutique buying app showing a product grid of handbags curated across vendors"
   links:
     - label: "digitalhaute.com"
       url: "https://digitalhaute.com"
@@ -47,6 +56,8 @@
   description: >-
     E-commerce marketing and sales.
   url: "https://nsyllc.com"
+  image: /assets/images/ventures/nsy.webp
+  image_alt: "NSY LLC web design studio homepage featuring a restaurant website displayed on a laptop"
   links:
     - label: "nsyllc.com"
       url: "https://nsyllc.com"

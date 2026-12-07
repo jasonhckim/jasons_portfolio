@@ -7,8 +7,8 @@ date_label: "2024 → present"
 stack: "React · TypeScript · Express · PostgreSQL · Google Gemini · FASHN API · Shopify"
 live_url: "https://modasync.ai/"
 outcome: "Generates e-commerce-ready color variants on demand — 8.5 min → 0.5 min and $26.25 → $1.54 per variant, a 94% cut in both time and cost."
-image: ""
-image_alt: "Before and after: studio photo versus AI-generated colorways"
+image: /assets/images/modasync.webp
+image_alt: "Modasync's live output set turning one hanger photo of a linen dress into a generated model shot, an apricot colorway, and a ghost-mannequin product image"
 placeholder: "Before / after variant grid — studio photo vs. AI-generated colorways"
 description: "Modasync turns one product photo into on-model shots and colorway variants for fashion e-commerce, cutting variant imagery time and cost by 94%."
 ---
