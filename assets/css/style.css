@@ -146,6 +146,11 @@ p { margin: 0 0 1rem; }
 /* --- Hero ----------------------------------------------------------------- */
 .hero { padding: 5.5rem 0 4rem; }
 .hero-inner { max-width: 60rem; }
+.hero-avatar {
+  width: 72px; height: 72px; border-radius: 50%; object-fit: cover;
+  object-position: 50% 30%; margin-bottom: 1.2rem; display: block;
+  border: 2px solid var(--surface); box-shadow: 0 3px 12px rgba(0,0,0,.14);
+}
 .hero-title {
   font-size: clamp(2.3rem, 6vw, 4.1rem);
   line-height: 1.04;
@@ -214,6 +219,23 @@ p { margin: 0 0 1rem; }
   margin: .2rem 0 1rem;
 }
 .work-body .text-link { margin-top: auto; }
+
+/* Text-only work cards — for AI-architected systems with no meaningful
+   screenshot. Styled as an intentional editorial panel, not a missing image. */
+.work-card--text { background: var(--bg-alt); border-left: 3px solid var(--accent); }
+.work-card--text .work-body { padding: 1.9rem 1.8rem; }
+.work-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; margin-bottom: .55rem;
+}
+.work-head .kicker { margin: 0; }
+.work-metric-chip {
+  font-family: var(--serif); font-weight: 600; font-size: 1.05rem; line-height: 1;
+  color: var(--accent); background: var(--surface); border: 1px solid #e3cccd;
+  padding: .32rem .7rem; border-radius: 999px; white-space: nowrap;
+}
+.work-card--text .work-title { font-size: 1.65rem; margin-bottom: 1rem; }
+.work-card--text .work-outcome { margin-bottom: 1.1rem; }
 
 /* --- Ventures ------------------------------------------------------------- */
 .venture-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
