@@ -219,8 +219,17 @@ p { margin: 0 0 1rem; }
 .venture-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .venture-card {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
-  padding: 1.6rem 1.5rem; display: flex; flex-direction: column; gap: .5rem;
+  display: flex; flex-direction: column; overflow: hidden;
+  transition: border-color .15s ease, transform .15s ease;
 }
+.venture-card:hover { border-color: #d2c8b8; transform: translateY(-2px); }
+.venture-thumb {
+  aspect-ratio: 16 / 9; border: none; border-bottom: 1px solid var(--line);
+  border-radius: 0; margin: 0; background: var(--bg-alt);
+}
+.venture-thumb.visual-slot { border-bottom: 1px dashed #d8b8bb; }
+.venture-thumb img { border-bottom: none; }
+.venture-body { padding: 1.4rem 1.5rem 1.5rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
 .venture-name { font-size: 1.3rem; margin: 0; }
 .venture-name a { color: var(--ink); }
 .venture-name a:hover { color: var(--accent); text-decoration: none; }
