@@ -1,34 +1,55 @@
-# Fashion AI Studio
-
-**Status:** Production | **Date:** 2024 | **Impact:** 94% time & cost reduction, 8.5 min → 0.5 min per variant
-
 ---
-
-Production-grade AI system that automates fashion product image generation, replacing traditional photography workflows for color variants, fabric swaps, and editorial styling.
+layout: case-study
+title: "Modasync"
+kind: "AI product imagery"
+status: "Live product · $99/mo"
+date_label: "2024 → present"
+stack: "React · TypeScript · Express · PostgreSQL · Google Gemini · FASHN API · Shopify"
+live_url: "https://modasync.ai/"
+outcome: "Generates e-commerce-ready color variants on demand — 8.5 min → 0.5 min and $26.25 → $1.54 per variant, a 94% cut in both time and cost."
+image: ""
+image_alt: "Before and after: studio photo versus AI-generated colorways"
+placeholder: "Before / after variant grid — studio photo vs. AI-generated colorways"
+description: "Modasync turns one product photo into on-model shots and colorway variants for fashion e-commerce, cutting variant imagery time and cost by 94%."
+---
 
 ## Problem
 
-Fashion brands spend 8-10 minutes per color variant in traditional photography workflows, requiring physical samples, studio time, and retouching. For a collection with 20 styles and 5 color variants each, this translates to 13+ hours of photographer time at $185/hour ($2,400+ per collection). The system eliminates this bottleneck by generating photorealistic product variants on-demand using AI, reducing time per variant from 8.5 minutes to ~30 seconds.
+Fashion brands spend 8–10 minutes per color variant in traditional photography
+workflows, each requiring physical samples, studio time, and retouching. A
+collection of 20 styles with 5 color variants each is 13+ hours of photographer
+time at $185/hour — $2,400+ per collection — before a single product goes live.
 
-## Constraints
+## Outcome
 
-**Technical:**
-- AI model APIs (Google Gemini, FASHN) are rate-limited and have variable latency (2-120 seconds per image)
-- Image generation must preserve exact garment structure, proportions, and non-fabric elements
-- Output quality must meet e-commerce standards (4K resolution, no AI artifacts)
-- Multi-tenant architecture requires strict workspace isolation and encrypted credential storage
+Modasync generates photorealistic product variants on demand, so the imagery is
+no longer the bottleneck.
 
-**Business:**
-- Users need to maintain brand consistency across transformations
-- Integration with Shopify requires bidirectional sync without data loss
-- Cost per transformation must remain predictable despite variable API pricing
+- **Time:** 8.5 minutes → ~0.5 minutes per color variant (**94% reduction**)
+- **Cost:** $26.25 → $1.54 per variant at a $185/hour photographer rate (**94% reduction**)
+- **Throughput:** 100+ images per batch processed asynchronously vs. sequential photography
+- **Quality:** e-commerce-ready output meeting brand standards (validated by design-team acceptance)
 
-**Operational:**
-- Failed generations must be retryable without manual intervention
-- Batch operations (100+ images) must handle partial failures gracefully
-- Prompt engineering changes must be versioned and rollback-capable
+Collections can launch with full color-variant coverage in hours instead of
+weeks, physical samples are only needed for final approval, and direct Shopify
+export cut manual upload time for catalog management.
 
-## System Architecture
+Started as the internal "Fashion AI Studio" system and is now a commercial
+product, **[Modasync](https://modasync.ai/)**, at $99/month.
+
+## How it works
+
+1. **Upload & grouping** — source images are grouped and assigned view types (front/back/side).
+2. **Transformation request** — the user picks a transformation: color, fabric, ghost-mannequin, editorial, or composite.
+3. **Prompt compilation** — a system prompt, template, and variables (including Pantone color specs) compile into the generation request.
+4. **Generation** — a job queue processes each output: retrieve the source, generate with Google Gemini (with retry), optionally run FASHN virtual try-on, validate the output, then store it.
+5. **Review & export** — the frontend polls status in real time; finished batches export as a ZIP or push straight to Shopify.
+
+<div class="appendix" markdown="1">
+
+## Technical appendix
+
+### System architecture
 
 ```
 User Upload → Image Group Creation → View Type Assignment
@@ -49,88 +70,39 @@ Real-time Status Polling → Frontend Updates
 Batch Export (ZIP download or Shopify push)
 ```
 
-**Key Components:**
-- **Frontend**: React + TypeScript with TanStack Query for state management
-- **Backend**: Express.js with PostgreSQL (Drizzle ORM) and Google Cloud Storage
-- **AI Services**: Google Gemini (image generation), FASHN API (virtual try-on)
-- **Integrations**: Shopify Admin API (product import/export)
-- **Authentication**: Session-based with workspace-scoped access control
+**Key components**
 
-## AI vs Deterministic Logic
+- **Frontend:** React + TypeScript with TanStack Query for state management
+- **Backend:** Express.js with PostgreSQL (Drizzle ORM) and Google Cloud Storage
+- **AI services:** Google Gemini (image generation), FASHN API (virtual try-on)
+- **Integrations:** Shopify Admin API (product import/export)
+- **Auth:** session-based with workspace-scoped access control
 
-**AI is used for:**
-- **Image transformation** (color variants, fabric swaps, ghost mannequin removal, editorial styling) — Google Gemini handles photorealistic pixel-level edits that require understanding garment structure, lighting, and material properties
-- **Virtual try-on** (FASHN API) — Generates model-worn images from flat-lay garments, requiring body geometry and fabric draping understanding
-- **View angle generation** — Creates new camera angles (front/back/side) from a single source image, requiring 3D understanding
+### AI vs. deterministic logic
 
-**Deterministic logic is used for:**
-- **Prompt compilation** — Template variable substitution, conditional block processing, and Pantone color specification mapping
-- **Job orchestration** — Output creation, status tracking, retry scheduling with exponential backoff
-- **Image validation** — File format checks, dimension verification, storage path normalization
-- **Shopify sync** — Product metadata mapping, variant matching, image position assignment
-- **Access control** — Workspace membership verification, role-based permission checks
+**AI handles** image transformation (color/fabric/ghost/editorial), virtual
+try-on, and new view-angle generation — tasks that require visual understanding
+of garment structure, lighting, and material.
 
-**Why these decisions:**
-- AI handles tasks requiring visual understanding and creative generation that cannot be algorithmically defined
-- Deterministic logic ensures reliability, reproducibility, and cost control for business-critical operations
-- Hybrid approach balances quality (AI) with predictability (deterministic) for production use
+**Deterministic logic handles** prompt compilation, job orchestration
+(status tracking, retry scheduling with exponential backoff), image validation,
+Shopify sync, and access control. This keeps business-critical operations
+reliable, reproducible, and cost-controlled while AI does the creative work.
 
-## Failure Modes & Safeguards
+### Failure modes & safeguards
 
-**Invalid AI Output:**
-- **Detection**: Format validation (PNG/JPEG), dimension checks, file size thresholds
-- **Handling**: Automatic retry with exponential backoff (max 3 attempts), job-level failure isolation (one failed output doesn't cancel entire batch)
-- **User Action**: Regeneration button per output, job-level cancellation, error messages with retryable vs. permanent failure classification
+- **Invalid AI output:** format and dimension validation; automatic retry with exponential backoff (max 3 attempts); one failed output never cancels the batch; per-output regeneration.
+- **Missing source images:** existence checks at job creation and before each AI call.
+- **API rate limits:** request queuing with `p-limit`; workspace credential validation before a job starts.
+- **Partial batch failures:** per-output status tracking; completed outputs stay available.
+- **Shopify sync conflicts:** style number as the unique key; export batches are atomic per batch.
+- **Operational:** job cancellation checked before expensive AI calls; 5-minute per-job timeout; workspace-scoped storage ACLs enforce isolation.
 
-**Edge Cases:**
-- **Missing source images**: Job creation validates image group existence; processing phase checks image availability before AI calls
-- **API rate limits**: Request queuing with `p-limit` (concurrent request throttling), workspace-level credential validation before job start
-- **Partial batch failures**: Per-output status tracking; completed outputs remain available even if job partially fails
-- **Shopify sync conflicts**: Import uses style number as unique key; export batches are atomic (all-or-nothing per batch)
+### What I'd improve next
 
-**Data Quality Issues:**
-- **Corrupted uploads**: Pre-upload validation (file type, size limits), post-upload integrity checks before storage
-- **Invalid view types**: Dropdown selection with predefined options, validation on assignment
-- **Malformed prompts**: Template compilation validates all required variables, fallback to default templates if custom templates fail
-- **Credential expiration**: Workspace credential validation endpoint, UI warnings for invalid API keys before job submission
+- Redis-based job queue for horizontal scaling and prioritization; a CDN cache for frequently regenerated variants.
+- Golden-image integration tests and an A/B framework for prompt templates; monitoring on API failure rates and completion times.
+- Video / 360° generation, ML-based quality scoring, and multi-model fallback (e.g. DALL·E) for critical jobs.
+- WebSocket status updates and low-res previews before full-quality renders.
 
-**Operational Safeguards:**
-- **Job cancellation**: Database flag checked before expensive AI calls; cleanup of in-progress outputs on cancellation
-- **Timeout handling**: 5-minute max wait per job; automatic failure after timeout with user notification
-- **Storage quota**: Object storage ACL policies prevent cross-workspace access; workspace-scoped queries enforce isolation
-
-## Results & Impact
-
-**Measured Metrics (from production usage):**
-- **Time savings**: 8.5 minutes → 0.5 minutes per color variant (94% reduction)
-- **Cost efficiency**: $26.25 → $1.54 per variant at $185/hour photographer rate (94% cost reduction)
-- **Throughput**: 100+ images per batch processed asynchronously vs. sequential photography
-- **Quality**: E-commerce-ready output meeting brand standards (validated by design team acceptance)
-
-**Business Impact:**
-- **Faster time-to-market**: Collections can launch with full color variant coverage in hours vs. weeks
-- **Reduced sample production**: Physical samples only needed for final approval, not every variant
-- **Scalability**: Handles seasonal collections with 500+ SKUs without linear cost increase
-- **Shopify integration**: Direct export reduces manual upload time by ~80% for catalog management
-
-## What I'd Improve Next
-
-**Performance:**
-- Implement Redis-based job queue for better horizontal scaling and job prioritization
-- Add image caching layer (CDN) for frequently regenerated variants to reduce API costs
-- Batch API requests where possible (e.g., Gemini batch API if available) to reduce latency
-
-**Reliability:**
-- Add comprehensive integration tests for transformation pipelines with golden image comparisons
-- Implement A/B testing framework for prompt templates to measure quality improvements
-- Add monitoring/alerting for API failure rates and job completion times
-
-**Features:**
-- Support for video generation (product videos, 360° views) using video-capable AI models
-- Automated quality scoring (ML-based) to flag outputs needing manual review before export
-- Multi-model fallback (e.g., OpenAI DALL-E as backup if Gemini fails) for critical jobs
-
-**User Experience:**
-- Real-time WebSocket updates for job status instead of polling
-- Preview generation at lower resolution before full-quality output to reduce wasted API calls
-- Collaborative features (comments, approvals) for team workflows
+</div>
