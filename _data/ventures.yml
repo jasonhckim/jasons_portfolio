@@ -13,18 +13,6 @@
     - label: "modasync.ai"
       url: "https://modasync.ai/"
 
-- name: "Restii"
-  tagline: "AI restaurant ordering & waitlist SaaS"
-  description: >-
-    A SaaS platform that handles restaurant ordering and waitlist management
-    with AI, cutting front-of-house friction for operators and guests.
-  url: "https://restii.com"
-  image: /assets/images/ventures/restii.webp
-  image_alt: "Restii waitlist and tableside ordering shown on a tablet and phone for all-you-can-eat restaurants"
-  links:
-    - label: "restii.com"
-      url: "https://restii.com"
-
 - name: "Broke College Eats"
   tagline: "Student restaurant deals"
   description: >-
@@ -32,7 +20,7 @@
     available on the web and as a native iOS app.
   url: "https://brokecollegeeats.com/"
   image: /assets/images/ventures/broke-college-eats.webp
-  image_alt: "Three Broke College Eats iOS app screens: student food deals near campus, a map of deals by city, and new daily lunch specials"
+  image_alt: "Broke College Eats homepage: 'Cheap eats near campus' beside the iOS app showing a deal-posting screen"
   links:
     - label: "brokecollegeeats.com"
       url: "https://brokecollegeeats.com/"
@@ -50,14 +38,3 @@
   links:
     - label: "digitalhaute.com"
       url: "https://digitalhaute.com"
-
-- name: "NSY LLC"
-  tagline: "E-commerce marketing & sales"
-  description: >-
-    E-commerce marketing and sales.
-  url: "https://nsyllc.com"
-  image: /assets/images/ventures/nsy.webp
-  image_alt: "NSY LLC web design studio homepage featuring a restaurant website displayed on a laptop"
-  links:
-    - label: "nsyllc.com"
-      url: "https://nsyllc.com"
