@@ -5,7 +5,9 @@ hero_kicker: "Fashion wholesale &amp; DTC · Los Angeles"
 hero_headline: "Head of e-commerce and AI innovation for fashion wholesale and DTC"
 hero_subhead: "I run the sales operation and ship the automation, from post-purchase revenue to 94% lower variant-photography cost."
 about_title: "Operator first, engineer second."
-portrait: ""
+portrait: /assets/images/jason-portrait.webp
+portrait_alt: "Jason Kim"
+hero_avatar: /assets/images/jason-avatar.webp
 description: "Jason Kim runs the sales operation and ships the automation for fashion wholesale and DTC — from post-purchase revenue to 94% lower variant-photography cost."
 ---
 
